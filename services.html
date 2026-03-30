@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services — Moon Ads Performance Marketing Agency</title>
+<meta name="description" content="Moon Ads offers Meta Ads, Google Ads, SEO, Funnel Strategy, Branding, D2C Growth, and Social Media Management. Full-service performance marketing for brands that want to scale.">
+<link rel="canonical" href="https://moonads.in/services">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:ital,wght@0,400;0,700;1,400;1,700&family=Manrope:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ============ MOON ADS — SHARED STYLES ============ */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --dark:#0c0c10;
+  --dark2:#141418;
+  --surface:#1c1c22;
+  --orange:#ff5c00;
+  --orange-light:#ff7a2e;
+  --white:#ffffff;
+  --light:#f4f2ee;
+  --light2:#eae8e3;
+  --mid:rgba(255,255,255,.45);
+  --mid-light:rgba(0,0,0,.35);
+  --dark-mid:rgba(0,0,0,.6);
+  --border-light:rgba(0,0,0,.08);
+  --border-dark:rgba(255,255,255,.07);
+  --mid-footer:rgba(255,255,255,.3);
+}
+html{scroll-behavior:smooth}
+body{background:var(--white);color:var(--dark);font-family:'Manrope',sans-serif;font-weight:300;overflow-x:hidden;cursor:none}
+
+/* CURSOR */
+.cur{width:8px;height:8px;background:var(--orange);border-radius:50%;position:fixed;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);transition:transform .1s}
+.cur-r{width:34px;height:34px;border:1px solid rgba(255,92,0,.35);border-radius:50%;position:fixed;pointer-events:none;z-index:9998;transform:translate(-50%,-50%)}
+body:hover .cur-r{transition:left .12s,top .12s}
+
+/* NAV */
+.site-nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 52px;height:72px;display:flex;justify-content:space-between;align-items:center;background:rgba(12,12,16,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--border-dark)}
+.nav-logo{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:.14em;color:var(--white);text-decoration:none}
+.nav-logo span{color:var(--orange)}
+.nav-menu{display:flex;gap:32px;align-items:center}
+.nav-menu a{color:rgba(255,255,255,.5);text-decoration:none;font-size:13px;letter-spacing:.04em;transition:color .25s;font-weight:400}
+.nav-menu a:hover{color:var(--white)}
+.nav-btn{border:1px solid var(--orange)!important;color:var(--orange)!important;padding:8px 20px!important;font-size:12px!important;letter-spacing:.1em;text-transform:uppercase;transition:all .25s!important}
+.nav-btn:hover{background:var(--orange)!important;color:var(--dark)!important}
+.nav-hamburger{display:none;flex-direction:column;gap:5px;background:none;border:none;cursor:pointer;padding:4px}
+.nav-hamburger span{display:block;width:22px;height:1.5px;background:var(--white);transition:all .3s}
+.mobile-menu{position:fixed;inset:0;background:var(--dark);z-index:190;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:32px;transform:translateX(100%);transition:transform .4s ease}
+.mobile-menu.open{transform:translateX(0)}
+.mobile-menu a{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--white);text-decoration:none;letter-spacing:.06em;transition:color .25s}
+.mobile-menu a:hover{color:var(--orange)}
+
+/* BUTTONS */
+.btn-primary{background:var(--orange);color:var(--white);padding:14px 36px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.13em;text-transform:uppercase;border:none;cursor:none;transition:all .3s;text-decoration:none;display:inline-block;font-weight:500}
+.btn-primary:hover{background:var(--orange-light);transform:translateY(-2px)}
+.btn-text-link{color:rgba(255,255,255,.6);font-size:13px;text-decoration:none;display:inline-flex;align-items:center;gap:6px;transition:color .25s;letter-spacing:.02em}
+.btn-text-link:hover{color:var(--white)}
+.btn-outline-dark{background:transparent;border:1px solid rgba(0,0,0,.2);color:var(--dark);padding:12px 28px;font-family:'DM Mono',monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;cursor:none;transition:all .3s;text-decoration:none;display:inline-block}
+.btn-outline-dark:hover{background:var(--dark);color:var(--white);border-color:var(--dark)}
+
+/* SECTION HELPERS */
+.sec-tag{font-family:'DM Mono',monospace;font-size:10px;color:var(--orange);letter-spacing:.22em;text-transform:uppercase;margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.sec-tag::before{content:'';width:20px;height:1px;background:var(--orange)}
+.sec-h{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,6vw,80px);line-height:.95;color:var(--dark)}
+.sec-h-light{color:var(--white)}
+.sec-h em{font-family:'Fraunces',serif;font-style:italic;color:var(--orange)}
+.sec-p{font-size:15px;color:var(--dark-mid);line-height:1.8}
+.sec-p-light{color:rgba(255,255,255,.55)}
+
+/* PAGE HERO (inner pages) */
+.page-hero{padding:100px 64px 80px;background:var(--dark);min-height:52vh;display:flex;flex-direction:column;justify-content:flex-end;position:relative;overflow:hidden;border-bottom:1px solid var(--border-dark)}
+.page-hero::before{content:attr(data-title);position:absolute;right:-20px;bottom:-30px;font-family:'Bebas Neue',sans-serif;font-size:200px;color:rgba(255,255,255,.025);line-height:1;pointer-events:none;letter-spacing:-.02em}
+.page-hero-tag{font-family:'DM Mono',monospace;font-size:10px;color:var(--orange);letter-spacing:.22em;text-transform:uppercase;margin-bottom:20px;display:flex;align-items:center;gap:10px}
+.page-hero-tag::before{content:'';width:20px;height:1px;background:var(--orange)}
+.page-hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(72px,11vw,140px);line-height:.92;color:var(--white);letter-spacing:-.01em}
+.page-hero h1 em{font-family:'Fraunces',serif;font-style:italic;color:var(--orange)}
+.page-hero-desc{font-size:16px;color:rgba(255,255,255,.5);max-width:520px;line-height:1.75;margin-top:28px}
+
+/* FOOTER */
+.site-footer{background:var(--dark);padding:80px 64px 32px;border-top:1px solid var(--border-dark)}
+.footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:64px;margin-bottom:64px}
+.footer-logo{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:.12em;color:var(--white);margin-bottom:12px}
+.footer-logo span{color:var(--orange)}
+.site-footer p{font-size:13px;color:rgba(255,255,255,.35);line-height:1.7;max-width:280px;margin-bottom:24px}
+.footer-socials{display:flex;gap:16px}
+.footer-socials a{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.35);text-decoration:none;letter-spacing:.08em;transition:color .25s}
+.footer-socials a:hover{color:var(--orange)}
+.footer-links h4{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.25);letter-spacing:.15em;text-transform:uppercase;margin-bottom:20px}
+.footer-links{display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:13px;color:rgba(255,255,255,.45);text-decoration:none;transition:color .25s}
+.footer-links a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid var(--border-dark);padding-top:28px;display:flex;justify-content:space-between;align-items:center}
+.footer-bottom span{font-family:'DM Mono',monospace;font-size:10px;color:rgba(255,255,255,.2);letter-spacing:.08em}
+
+/* SCROLL REVEAL */
+.rev{opacity:0;transform:translateY(28px);transition:opacity .85s ease,transform .85s ease}
+.rev.on{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+
+/* MARQUEE */
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+
+/* RESPONSIVE */
+@media(max-width:1024px){
+  .footer-top{grid-template-columns:1fr 1fr;gap:40px}
+}
+@media(max-width:768px){
+  .site-nav{padding:0 24px}
+  .nav-menu{display:none}
+  .nav-hamburger{display:flex}
+  .site-footer{padding:60px 24px 28px}
+  .footer-top{grid-template-columns:1fr 1fr;gap:32px}
+  .page-hero{padding:80px 24px 60px}
+  .page-hero h1{font-size:clamp(56px,15vw,100px)}
+}
+@media(max-width:480px){
+  .footer-top{grid-template-columns:1fr}
+}
+
+
+.pill-nav{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:200;background:rgba(15,15,18,0.92);backdrop-filter:blur(16px);border-radius:100px;padding:10px 8px;display:flex;align-items:center;gap:2px;border:1px solid rgba(255,255,255,.08);box-shadow:0 8px 32px rgba(0,0,0,.4)}
+.pill-home{width:40px;height:40px;background:#ff5500;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;flex-shrink:0}
+.pill-nav a:not(.pill-home){color:rgba(255,255,255,.55);text-decoration:none;font-size:13px;letter-spacing:.03em;padding:10px 18px;border-radius:100px;transition:all .25s;white-space:nowrap}
+.pill-nav a:not(.pill-home):hover{color:#fff;background:rgba(255,255,255,.07)}
+.pill-cta{background:#ff5500!important;color:#fff!important;padding:10px 20px!important;border-radius:100px!important}
+
+</style>
+<style>
+/* SERVICES PAGE */
+.svc-list{padding:0 64px 120px;background:var(--white)}
+.svc-full{display:grid;grid-template-columns:1fr 2fr;gap:0;border-bottom:1px solid var(--border-light);padding:72px 0;align-items:start;transition:background .3s}
+.svc-full:first-child{padding-top:80px}
+.svc-full:hover .svc-full-num{color:var(--orange)}
+.svc-full-left{position:sticky;top:100px}
+.svc-full-num{font-family:'DM Mono',monospace;font-size:11px;color:var(--mid-light);letter-spacing:.12em;margin-bottom:20px;transition:color .3s}
+.svc-full-title{font-family:'Bebas Neue',sans-serif;font-size:52px;color:var(--dark);letter-spacing:.03em;line-height:1;margin-bottom:12px}
+.svc-full-tag{font-family:'DM Mono',monospace;font-size:10px;color:var(--orange);letter-spacing:.14em;text-transform:uppercase}
+.svc-full-right{}
+.svc-full-desc{font-size:16px;color:var(--dark-mid);line-height:1.85;margin-bottom:36px}
+.svc-full-tags{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px}
+.svc-tag{font-family:'DM Mono',monospace;font-size:10px;color:var(--dark);border:1px solid rgba(0,0,0,.15);padding:5px 12px;letter-spacing:.08em;transition:all .25s}
+.svc-tag:hover{background:var(--orange);color:var(--white);border-color:var(--orange)}
+.svc-includes{background:var(--light);padding:32px;margin-top:8px}
+.svc-includes h4{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.06em;margin-bottom:20px;color:var(--dark)}
+.svc-includes ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.svc-includes li{font-size:13px;color:var(--dark-mid);display:flex;align-items:flex-start;gap:10px;line-height:1.5}
+.svc-includes li::before{content:'→';color:var(--orange);flex-shrink:0;font-size:12px;margin-top:1px}
+
+/* PROCESS */
+.process-sec{padding:120px 64px;background:var(--dark)}
+.process-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;margin-top:72px}
+.process-step{background:rgba(255,255,255,.03);padding:44px 32px;border:1px solid var(--border-dark);position:relative;overflow:hidden}
+.process-step::before{content:'';position:absolute;top:0;left:0;width:2px;height:0;background:var(--orange);transition:height .5s ease}
+.process-step.on::before{height:100%}
+.ps-num{font-family:'Bebas Neue',sans-serif;font-size:60px;color:rgba(255,255,255,.05);line-height:1;margin-bottom:20px}
+.ps-title{font-family:'Bebas Neue',sans-serif;font-size:24px;color:var(--white);letter-spacing:.04em;margin-bottom:10px}
+.ps-desc{font-size:13px;color:rgba(255,255,255,.4);line-height:1.7}
+
+/* WHY US */
+.why-sec{padding:120px 64px;background:var(--light)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;margin-top:72px}
+.why-item{background:var(--white);padding:44px 36px;border-bottom:3px solid transparent;transition:border-color .3s,transform .3s}
+.why-item:hover{border-bottom-color:var(--orange);transform:translateY(-4px)}
+.why-icon{font-size:36px;margin-bottom:20px;display:block}
+.why-title{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--dark);letter-spacing:.04em;margin-bottom:10px}
+.why-desc{font-size:14px;color:var(--dark-mid);line-height:1.7}
+
+@media(max-width:1024px){
+  .svc-list{padding:0 24px 80px}
+  .svc-full{grid-template-columns:1fr;gap:32px}
+  .svc-full-left{position:static}
+  .process-steps{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:768px){
+  .process-steps{grid-template-columns:1fr}
+  .why-grid{grid-template-columns:1fr}
+  .process-sec,.why-sec{padding:72px 24px}
+}
+</style>
+</head>
+<body>
+<!-- BOTTOM PILL NAV -->
+<nav class="pill-nav">
+  <a href="index.html" class="pill-home" title="Home">
+    <svg viewBox="0 0 24 24" fill="white" width="16" height="16"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22" fill="none" stroke="white" stroke-width="2"/></svg>
+  </a>
+  <a href="services.html">Services</a>
+  <a href="work.html">Work</a>
+  <a href="about.html">About</a>
+  <a href="contact.html" class="pill-cta">Contact →</a>
+</nav>
+<div class="cur" id="cur"></div>
+<div class="cur-r" id="curR"></div>
+
+
+
+
+<!-- PAGE HERO -->
+<section class="page-hero" data-title="SERVICES">
+  <div class="page-hero-tag">What We Offer</div>
+  <h1>OUR<br><em>SERVICES</em></h1>
+  <p class="page-hero-desc">From paid ads to brand identity — every service built around one goal: measurable revenue growth for your business.</p>
+</section>
+
+<!-- SERVICES LIST -->
+<div class="svc-list">
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">01</div>
+      <div class="svc-full-title">Performance Marketing</div>
+      <div class="svc-full-tag">Meta · Google · Amazon</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">We build and manage high-converting paid advertising campaigns across Meta, Google, and Amazon — the three biggest platforms for generating trackable, scalable revenue. Every campaign is built on data, optimized continuously, and reported transparently.</p>
+      <p class="svc-full-desc">Whether you're a D2C brand scaling to ₹1 crore or a coach launching your first offer, we build campaigns that pay for themselves.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Meta Ads (Facebook + Instagram)</span>
+        <span class="svc-tag">Google Search Ads</span>
+        <span class="svc-tag">Google Shopping</span>
+        <span class="svc-tag">Amazon PPC</span>
+        <span class="svc-tag">YouTube Ads</span>
+        <span class="svc-tag">Retargeting Campaigns</span>
+        <span class="svc-tag">Lookalike Audiences</span>
+        <span class="svc-tag">Performance Max</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Full campaign strategy and audience research</li>
+          <li>Ad creative development (static, video, carousel)</li>
+          <li>Pixel and conversion tracking setup</li>
+          <li>A/B testing across creatives and audiences</li>
+          <li>Weekly performance reports with insights</li>
+          <li>Continuous optimization and budget management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">02</div>
+      <div class="svc-full-title">Funnel Strategy</div>
+      <div class="svc-full-tag">Lead Gen · CRM · Automation</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">A great ad sends traffic. A great funnel turns that traffic into revenue. We build end-to-end conversion systems — landing pages, lead magnets, email sequences, WhatsApp automation, and CRM pipelines — that nurture prospects from first click to closed sale.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Landing Page Design</span>
+        <span class="svc-tag">Lead Magnet Strategy</span>
+        <span class="svc-tag">Email Automation</span>
+        <span class="svc-tag">WhatsApp Marketing</span>
+        <span class="svc-tag">GoHighLevel CRM</span>
+        <span class="svc-tag">Appointment Booking</span>
+        <span class="svc-tag">Webinar Funnels</span>
+        <span class="svc-tag">Sales Page Copywriting</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Full funnel architecture and strategy</li>
+          <li>Landing page design and development</li>
+          <li>Automated email and WhatsApp sequences</li>
+          <li>CRM setup and pipeline configuration</li>
+          <li>Conversion rate optimization (CRO)</li>
+          <li>Performance tracking and funnel analytics</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">03</div>
+      <div class="svc-full-title">Branding & Creative</div>
+      <div class="svc-full-tag">Identity · Packaging · Design</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">Strong brands don't just look good — they communicate trust, value, and personality instantly. Our creative team has built brand identities, packaging designs, and visual systems for 100+ brands across India, the UAE, and internationally.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Logo & Brand Identity</span>
+        <span class="svc-tag">Packaging Design</span>
+        <span class="svc-tag">Social Media Creatives</span>
+        <span class="svc-tag">Ad Creative Production</span>
+        <span class="svc-tag">Brand Guidelines</span>
+        <span class="svc-tag">Video Editing & Reels</span>
+        <span class="svc-tag">Photoshoot Direction</span>
+        <span class="svc-tag">Product Photography</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Brand discovery and competitor analysis</li>
+          <li>Logo design with multiple concept rounds</li>
+          <li>Packaging design for print and digital</li>
+          <li>Monthly social media content calendar</li>
+          <li>Ad creative production for paid campaigns</li>
+          <li>Brand guidelines document</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">04</div>
+      <div class="svc-full-title">SEO & Content</div>
+      <div class="svc-full-tag">Organic · Authority · Rankings</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">Paid ads stop the moment you stop spending. SEO builds compounding organic traffic that grows over time. We handle technical SEO, content strategy, and link building to get your brand ranking for keywords that drive revenue, not just traffic.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Technical SEO Audit</span>
+        <span class="svc-tag">Keyword Research</span>
+        <span class="svc-tag">On-Page Optimization</span>
+        <span class="svc-tag">Blog & Content Strategy</span>
+        <span class="svc-tag">Local SEO</span>
+        <span class="svc-tag">Link Building</span>
+        <span class="svc-tag">Pinterest SEO</span>
+        <span class="svc-tag">Google Search Console</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Full technical SEO audit and remediation</li>
+          <li>Monthly keyword research and mapping</li>
+          <li>On-page optimization for all key pages</li>
+          <li>SEO blog content — 4-8 posts/month</li>
+          <li>Google Search Console and Analytics setup</li>
+          <li>Monthly ranking reports with action plan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">05</div>
+      <div class="svc-full-title">D2C Growth</div>
+      <div class="svc-full-tag">Shopify · Amazon · eCommerce</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">Direct-to-consumer brands need more than just ads — they need a complete growth system. We manage the full stack: Shopify store optimization, Amazon storefront, influencer campaigns, loyalty programs, and customer retention strategy.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Shopify CRO</span>
+        <span class="svc-tag">Amazon Store Management</span>
+        <span class="svc-tag">Influencer Marketing</span>
+        <span class="svc-tag">Loyalty Programs</span>
+        <span class="svc-tag">Email Marketing</span>
+        <span class="svc-tag">Product Launch Strategy</span>
+        <span class="svc-tag">Customer Retention</span>
+        <span class="svc-tag">Revenue Analytics</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Shopify store audit and CRO improvements</li>
+          <li>Amazon listing optimization and ad management</li>
+          <li>Influencer identification and campaign management</li>
+          <li>Loyalty and referral program setup</li>
+          <li>Customer lifecycle email automation</li>
+          <li>Monthly growth report with scaling plan</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="svc-full rev">
+    <div class="svc-full-left">
+      <div class="svc-full-num">06</div>
+      <div class="svc-full-title">Social Media</div>
+      <div class="svc-full-tag">Content · Growth · Community</div>
+    </div>
+    <div class="svc-full-right">
+      <p class="svc-full-desc">Your social media is your brand's first impression for most new customers. We handle everything from strategy and content creation to posting, community management, and growth — so your brand shows up consistently and builds genuine audience trust.</p>
+      <div class="svc-full-tags">
+        <span class="svc-tag">Instagram Management</span>
+        <span class="svc-tag">Facebook Page Management</span>
+        <span class="svc-tag">LinkedIn Marketing</span>
+        <span class="svc-tag">Pinterest Strategy</span>
+        <span class="svc-tag">Reels & Short Video</span>
+        <span class="svc-tag">Content Calendar</span>
+        <span class="svc-tag">Community Management</span>
+        <span class="svc-tag">Growth Strategy</span>
+      </div>
+      <div class="svc-includes">
+        <h4>What's Included</h4>
+        <ul>
+          <li>Monthly content calendar and strategy</li>
+          <li>20-30 posts/month with custom creatives</li>
+          <li>Reels and short video production</li>
+          <li>Caption writing and hashtag strategy</li>
+          <li>Community management and DM responses</li>
+          <li>Monthly analytics report with growth insights</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section class="process-sec">
+  <div class="rev">
+    <div class="sec-tag">How We Work</div>
+    <h2 class="sec-h sec-h-light">OUR PROCESS</h2>
+  </div>
+  <div class="process-steps">
+    <div class="process-step rev d1">
+      <div class="ps-num">01</div>
+      <div class="ps-title">Discover</div>
+      <div class="ps-desc">We start by understanding your business, goals, audience, and competitors. No assumptions — just deep research and honest assessment.</div>
+    </div>
+    <div class="process-step rev d2">
+      <div class="ps-num">02</div>
+      <div class="ps-title">Strategize</div>
+      <div class="ps-desc">We build a tailored strategy with clear KPIs, channel mix, budget allocation, and a 90-day growth roadmap — before spending a single dollar.</div>
+    </div>
+    <div class="process-step rev d3">
+      <div class="ps-num">03</div>
+      <div class="ps-title">Execute</div>
+      <div class="ps-desc">We launch campaigns, creatives, and systems with precision. Every element is tracked from day one. Speed and quality, not just one.</div>
+    </div>
+    <div class="process-step rev d4">
+      <div class="ps-num">04</div>
+      <div class="ps-title">Scale</div>
+      <div class="ps-desc">Once we find what works, we scale it. We optimize relentlessly — cutting what doesn't work and doubling down on what does.</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-sec">
+  <div class="rev">
+    <div class="sec-tag">Why Moon Ads</div>
+    <h2 class="sec-h">WHY BRANDS<br>CHOOSE US</h2>
+  </div>
+  <div class="why-grid rev d1">
+    <div class="why-item">
+      <span class="why-icon">🎯</span>
+      <div class="why-title">Results First</div>
+      <div class="why-desc">We measure success in revenue, ROAS, and qualified leads — not impressions or vanity metrics. Every campaign has clear KPIs from day one.</div>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">🔧</span>
+      <div class="why-title">Full Stack</div>
+      <div class="why-desc">From brand identity to paid ads, SEO, funnels, and email — we handle everything so you don't have to stitch together 5 different agencies.</div>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">🌍</span>
+      <div class="why-title">Global Reach</div>
+      <div class="why-desc">We've run campaigns targeting India, UAE, USA, Canada, and the UK. We understand markets, cultures, and what converts in each geography.</div>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">📊</span>
+      <div class="why-title">Transparent Reporting</div>
+      <div class="why-desc">Weekly and monthly reports with clear numbers. No smoke and mirrors. You always know where your money is going and what it's producing.</div>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">⚡</span>
+      <div class="why-title">Speed to Market</div>
+      <div class="why-desc">We move fast without sacrificing quality. Most clients are live with campaigns within 7 days of onboarding.</div>
+    </div>
+    <div class="why-item">
+      <span class="why-icon">🤝</span>
+      <div class="why-title">Long-Term Partnership</div>
+      <div class="why-desc">Our clients stay with us for years because we grow as they grow. We're invested in your long-term success, not just the first month's results.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div style="padding:100px 64px;background:var(--dark);display:flex;justify-content:space-between;align-items:center;gap:40px" class="rev">
+  <div>
+    <div class="sec-tag">Ready to Start?</div>
+    <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,7vw,88px);color:var(--white);line-height:.95">LET'S BUILD<br>SOMETHING GREAT.</h2>
+  </div>
+  <a href="contact.html" class="btn-primary" style="flex-shrink:0">Get a Free Strategy Call →</a>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="footer-logo">MOON<span>.</span>ADS</div>
+      <p>Full-service performance marketing agency. India · Dubai · Global.</p>
+      <div class="footer-socials"><a href="#">Instagram</a><a href="#">LinkedIn</a><a href="#">WhatsApp</a></div>
+    </div>
+    <div class="footer-links"><h4>Agency</h4><a href="about.html">About Us</a><a href="services.html">Services</a><a href="work.html">Our Work</a><a href="contact.html">Contact</a></div>
+    <div class="footer-links"><h4>Services</h4><a href="services.html">Performance Marketing</a><a href="services.html">Funnel Strategy</a><a href="services.html">Branding & Creative</a><a href="services.html">SEO & Content</a></div>
+    <div class="footer-links"><h4>Contact</h4><a href="/cdn-cgi/l/email-protection#dab3b4bcb59ab7b5b5b4bbbea9f4b3b4"><span class="__cf_email__" data-cfemail="ef86818980af828080818e8b9cc18681">[email&#160;protected]</span></a><a href="https://alishfirasta.com">Work with Alish</a><span style="color:var(--mid-footer);font-size:12px">Surat, India · Dubai, UAE</span></div>
+  </div>
+  <div class="footer-bottom"><span>© 2026 Moon Ads. All rights reserved.</span><span>moonads.in</span></div>
+</footer>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+// Cursor
+const cur=document.getElementById('cur'),curR=document.getElementById('curR');
+let mx=0,my=0,rx=0,ry=0;
+if(cur&&curR){
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px'});
+  (function a(){rx+=(mx-rx)*.11;ry+=(my-ry)*.11;curR.style.left=rx+'px';curR.style.top=ry+'px';requestAnimationFrame(a)})();
+}
+
+// Scroll reveal
+const obs=new IntersectionObserver(e=>{e.forEach(el=>{if(el.isIntersecting)el.target.classList.add('on')})},{threshold:.07});
+document.querySelectorAll('.rev').forEach(el=>obs.observe(el));
+
+// Nav scroll state
+const nav=document.getElementById('nav');
+if(nav){
+  window.addEventListener('scroll',()=>{
+    nav.style.borderBottomColor=window.scrollY>50?'rgba(255,255,255,.1)':'rgba(255,255,255,.07)';
+  });
+}
+
+// Mobile menu
+const ham=document.getElementById('hamburger');
+const mob=document.getElementById('mobileMenu');
+if(ham&&mob){
+  ham.addEventListener('click',()=>{
+    mob.classList.t
